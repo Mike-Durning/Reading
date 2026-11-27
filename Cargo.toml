@@ -1,0 +1,33 @@
+[package]
+name = "reading"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+description = "An offline, native RSVP reading desk"
+license = "MIT"
+
+[dependencies]
+anyhow = "1.0"
+chrono = { version = "0.4", features = ["serde"] }
+eframe = { version = "=0.37.0", default-features = false, features = ["wgpu", "default_fonts", "accesskit", "clipboard", "system_fonts"] }
+egui = { version = "=0.37.0", default-features = false }
+fontdb = { version = "0.23", default-features = false, features = ["std", "fs"] }
+pdf-extract = "0.12.1"
+rfd = { version = "0.17.2", default-features = false }
+roxmltree = "0.21"
+scraper = { version = "0.24", default-features = false }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+tempfile = "3.27"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", default-features = false, features = ["fmt", "std"] }
+unicode-segmentation = "1.13"
+zip = { version = "9.4", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+
+[profile.release]
+lto = "thin"
+strip = true
+
+[lints.rust]
+unsafe_code = "forbid"

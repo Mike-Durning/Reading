@@ -1,0 +1,11 @@
+Reading is a little room for your next big idea.
+
+Open a book, drop in a document, or paste a passage. Your library keeps a local copy, so the original can move without interrupting your reading.
+
+The red letter stays in the same place while each word changes around it. You can choose a different font, make the words larger, or show a few neighboring words for context. Use the controls below to find a comfortable pace.
+
+Press Space to begin. The controls disappear when your mouse rests, leaving only the words. Move your mouse or pause to bring them back. F11 opens the reader in fullscreen, and Escape returns you to the controls.
+
+Every document remembers your place. The history view records your visits and reading time. Compression keeps source documents and extracted text together while saving space where possible.
+
+Start slowly, find your rhythm, and make room for reading.
